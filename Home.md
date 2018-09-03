@@ -190,5 +190,5 @@ Releases your package on NPM. Builds beforehand.
 
 ### pack
 
-Creates a .tgz file in your library root with the identical contents of what would get published to npm. You can install this file in other projects using `npm i /path/to/my-library.tgz` to test it.
+Creates a .tgz file in your library root with the identical contents of what would get published to npm. You can install this file in other projects using `npm i /path/to/my-library.tgz` to test it. Builds beforehand.
 
