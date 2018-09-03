@@ -154,6 +154,14 @@ This command performs the first time setup of your library.
 
 See the [Getting Started section](#getting-started) for more details.
 
+Arguments:
+
+* **-D --dependency \<dependency\>** - Decides on how to add create-react-prototype as a dependency.
+  * **npm(default)** - Adds the create-react-prototype NPM package as a devDependency.
+  * **local** - Adds create-react-prototype by determining its local installation path. Useful if you want to develop on create-react-prototype.
+  * **retain** - Your current package.json setting will be retained.
+  * **none** - create-react-prototype will not be added as a devDependency. (Not recommended)
+
 ### build
 
 This builds your library in production mode. Production mode makes various optimizations to the code that improves user experience but will make it harder to debug. See the `watch` command for development usage.
