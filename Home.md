@@ -172,6 +172,10 @@ The build output is placed under /dist, and mirrors your file structure 1:1. Som
 
 Similar to build, but compiles in development mode. Furthermore, the CLI stays active and listens to file system changes. Should anything change, the file or directory will be recompiled.
 
+If you get a ENOSPC error, but you actually have free disk space - it means that your OS watcher limit is too for the amount of files in your library.
+
+Follow this description to increase the limit: https://confluence.jetbrains.com/display/IDEADEV/Inotify+Watches+Limit
+
 ### test
 
 Runs all unit tests in your project. Unit tests are powered by Jest. A unit test can be created by creating files ending with `.test.js` in the /src directory.
