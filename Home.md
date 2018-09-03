@@ -178,6 +178,17 @@ Runs all unit tests in your project. Unit tests are powered by Jest. A unit test
 
 See the Jest documentation for more details: https://jestjs.io/
 
+Arguments:
 
+* **-W --watch** - Watches the tests for changes. (Only available if *a* git repository exists)
+* **-WA -watchAll** - Watches the tests for changes. (Only available if *no* git repository exists)
+* **-D --debug**  Runs jest in debug mode
 
+### release
+
+Releases your package to NPM. Builds beforehand.
+
+### pack
+
+Creates a .tgz file in your library root with the identical contents of what would get published to npm. You can install this file in other projects using `npm i /path/to/my-library.tgz` to test it.
 
