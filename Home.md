@@ -124,6 +124,7 @@ export default Time;
 Let's import and display it in the example:
 
 ```patch
+// example/src/App.js
  import MyComponent from "my-library";
 +import Time from "my-library/Time";
  import './App.css';
@@ -137,11 +138,38 @@ And we can instantly see the new component in the example:
 
 ![](https://patrick-sachs.de/content/create-react/wiki_3.png)
 
----
+## Command Reference
 
-You can also open the CLI without any arguments to enter a REPL mode:
+> ###### Hint
+>
+> You can open the CLI without any arguments to enter a REPL mode:
+>
+> ```
+> $ create-react-prototype
+> ```
 
-```
-$ create-react-prototype
-```
+### init
+
+This command performs the first time setup of your library.
+
+See the [Getting Started section](#getting-started) for more details.
+
+### build
+
+This builds your library in production mode. Production mode makes various optimizations to the code that improves user experience but will make it harder to debug. See the `watch` command for development usage.
+
+The build output is placed under /dist, and mirrors your file structure 1:1. Some additional files like your package.json, README and TypeScript definitions are also copied.
+
+### watch
+
+Similar to build, but compiles in development mode. Furthermore, the CLI stays active and listens to file system changes. Should anything change, the file or directory will be recompiled.
+
+### test
+
+Runs all unit tests in your project. Unit tests are powered by Jest. A unit test can be created by creating files ending with `.test.js` in the /src directory.
+
+See the Jest documentation for more details: https://jestjs.io/
+
+
+
 
