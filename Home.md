@@ -166,11 +166,13 @@ Arguments:
 
 This builds your library in production mode. Production mode makes various optimizations to the code that improves user experience but will make it harder to debug. See the `watch` command for development usage.
 
+ESLint is ran over each file catch as many problems as possible early on.
+
 The build output is placed under /dist, and mirrors your file structure 1:1. Some additional files like your package.json, README and TypeScript definitions are also copied.
 
 ### watch
 
-Similar to build, but compiles in development mode. Furthermore, the CLI stays active and listens to file system changes. Should anything change, the file or directory will be recompiled.
+Similar to build, but compiles in development mode. Furthermore, the CLI stays active and listens to file system changes. Should anything change, the file or directory will be recompiled & relinted.
 
 If you get a ENOSPC error, but you actually have free disk space - it means that your OS watcher limit is too for the amount of files in your library.
 
