@@ -71,21 +71,55 @@ The build output of your application. The content in this directory is generated
 
 Since the content of this directory is used to publish the library instead of the root directory it also contains a copy of your package.json along with some other files.
 
+### /example/
 
+This can either be your playground to test your features, or a full fledged demo your your users. 
 
-Most of these files and directories should be self explanatory. One important directory is `/example`: This can either be your playground of testing your features, or a full fledged demo your your users. Since it is a create-react-app you can find documentation about it here should you intend to do something advanced with it: https://github.com/facebook/create-react-app
+Since it is a create-react-app you can find documentation about it here should you intend to do something advanced with it: https://github.com/facebook/create-react-app
+
+Feel free to edit the example in order to be able to properly showcase your work.
+
+One important thing to keep in mind is that the example uses the content of your /dist folder. For this reason it is important to run in your root directory `npm run watch` if you want live reloading features in the example.
 
 ## Hello World!
 
-Let's see how fast we can get a "Hello World" on our screen. Let's edit our src/index.js file and insert the following code into it:
+Let's see how fast we can get a "Hello World" on our screen. Now that we have set up our library run the following commands:
 
+```
+$ npm run watch
+$ cd example
+$ npm run start
+```
 
+After a second or two your browser should open and display a slightly modified create-react-app.
 
+![](https://patrick-sachs.de/content/create-react/wiki_1.png)
 
+Let's edit /src/index.js:
 
+```patch
+-export default () => (<span>Welcome to <em>my-library</em>!</span>);
++export default () => (<span>Welcome to <em>my-awesome-library</em>, powered by create-react-prototype!</span>);
+```
 
+Let's add a new component to our library:
 
+```jsx
+// src/Time.js
+import * as React from "react";
 
+class Time extends React.PureComponent {
+  render() {
+    return (<span>It is {this.props.date.toLocaleTimeString()}.</span>);
+  }
+}
+
+export default Time;
+```
+
+This causes the example to reload:
+
+![](https://patrick-sachs.de/content/create-react/wiki_2.png)
 
 
 ---
