@@ -166,7 +166,7 @@ Arguments:
 
 This builds your library in production mode. Production mode makes various optimizations to the code that improves user experience but will make it harder to debug. See the `watch` command for development usage.
 
-ESLint is ran over each file catch as many problems as possible early on.
+ESLint is ran over each file to catch as many problems as possible early on. The ESLint configuration uses the same settings as the ones used by create-react-app to ensure a consistent coding experience between the example and your library.
 
 The build output is placed under /dist, and mirrors your file structure 1:1. Some additional files like your package.json, README and TypeScript definitions are also copied.
 
