@@ -184,9 +184,9 @@ Arguments:
 * **-WA -watchAll** - Watches the tests for changes. (Only available if *no* git repository exists)
 * **-D --debug**  Runs jest in debug mode
 
-### release
+### publish
 
-Releases your package to NPM. Builds beforehand.
+Releases your package on NPM. Builds beforehand.
 
 ### pack
 
