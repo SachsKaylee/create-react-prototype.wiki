@@ -102,6 +102,10 @@ Let's edit /src/index.js:
 +export default () => (<span>Welcome to <em>my-awesome-library</em>, powered by create-react-prototype!</span>);
 ```
 
+This causes the example to reload:
+
+![](https://patrick-sachs.de/content/create-react/wiki_2.png)
+
 Let's add a new component to our library:
 
 ```jsx
@@ -117,10 +121,21 @@ class Time extends React.PureComponent {
 export default Time;
 ```
 
-This causes the example to reload:
+Let's import and display it in the example:
 
-![](https://patrick-sachs.de/content/create-react/wiki_2.png)
+```patch
+ import MyComponent from "my-library";
++import Time from "my-library/Time";
+ import './App.css';
+...
+ </header>
++ <h2><Time date={new Date()} /></h2>
+ <p className="App-intro">
+```
 
+And we can instantly see the new component in the example:
+
+![](https://patrick-sachs.de/content/create-react/wiki_3.png)
 
 ---
 
