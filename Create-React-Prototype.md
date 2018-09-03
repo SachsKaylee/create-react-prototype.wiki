@@ -1,6 +1,6 @@
 Welcome to the create-react-prototype wiki!
 
-This wiki will we a (hopefully) comprehensive guide to this CLI.
+This wiki will be a (hopefully) comprehensive guide to this CLI.
 
 The main goal of create-react-prototype is to make your life as a library author easier. It saves you from having to worry about **how** to compile, test and build your library and lets you focus on **actually writing** your application.
 
