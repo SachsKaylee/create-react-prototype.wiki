@@ -193,3 +193,22 @@ Releases your package on NPM. Builds beforehand.
 
 Creates a .tgz file in your library root with the identical contents of what would get published to npm. You can install this file in other projects using `npm i /path/to/my-library.tgz` to test it. Builds beforehand.
 
+### example/start
+
+Starts your example in development mode(default port: 3000). Make sure to run the watch command of your library first.
+
+### example/build
+
+Builds your example into a static build output you can deploy somewhere.
+
+### example/eject
+
+Ejects your example create-react-app. Ejecting is not being tested with this CLI. Read more about ejecting and create-react-app in general here: https://github.com/facebook/create-react-app
+
+### storybook/start
+
+Starts your storybook in development mode(default port: 9001). Make sure to run the watch command of your library first.
+
+### example/build
+
+Builds your storybook into a static build output you can deploy somewhere.
