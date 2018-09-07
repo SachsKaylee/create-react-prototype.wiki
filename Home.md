@@ -201,10 +201,6 @@ Starts your example in development mode(default port: 3000). Make sure to run th
 
 Builds your example into a static build output you can deploy somewhere.
 
-### example/eject
-
-Ejects your example create-react-app. Ejecting is not being tested with this CLI. Read more about ejecting and create-react-app in general here: https://github.com/facebook/create-react-app
-
 ### storybook/start
 
 Starts your storybook in development mode(default port: 9001). Make sure to run the watch command of your library first.
