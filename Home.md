@@ -153,9 +153,12 @@ Arguments:
 
 * **-D --dependency \<dependency\>** - Decides on how to add create-react-prototype as a dependency.
   * **npm(default)** - Adds the create-react-prototype NPM package as a devDependency.
-  * **local** - Adds create-react-prototype by determining its local installation path. Useful if you want to develop on create-react-prototype.
   * **retain** - Your current package.json setting will be retained.
-  * **none** - create-react-prototype will not be added as a devDependency. (Not recommended)
+  * **local** - Adds create-react-prototype by determining its local installation path. (Not recommended, only useful if you want to develop on create-react-prototype)
+  * **none** - create-react-prototype will not be added as a devDependency. (Not recommended, this would require all contributors to have create-react-prototype installed globally)
+* **-Y --yes** - Skip the NPM package creation questions. (Not recommended, as we use some answers provided in it to generate files)
+* **-NE --noExample** - Opt out of creating an example project.
+* **-NS --noStorybook** - Opt out of creating a storybook project.
 
 ### build
 
