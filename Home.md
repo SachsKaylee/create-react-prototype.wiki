@@ -156,9 +156,12 @@ Arguments:
   * **retain** - Your current package.json setting will be retained.
   * **local** - Adds create-react-prototype by determining its local installation path. (Not recommended, only useful if you want to develop on create-react-prototype)
   * **none** - create-react-prototype will not be added as a devDependency. (Not recommended, this would require all contributors to have create-react-prototype installed globally)
+* **-P --packageManager <packageManager>** - Specify the package manager to use for your project.
+  * **npm(default)** - Use NPM. https://github.com/npm/cli
+  * **yarn** - Use Yarn. https://yarnpkg.com/en/
 * **-Y --yes** - Skip the NPM package creation questions. (Not recommended, as we use some answers provided in it to generate files)
-* **-NE --noExample** - Opt out of creating an example project.
-* **-NS --noStorybook** - Opt out of creating a storybook project.
+* **--noExample** - Opt out of creating an example project.
+* **--noStorybook** - Opt out of creating a storybook project.
 
 ### build
 
