@@ -159,7 +159,7 @@ Arguments:
 * **-P --packageManager <packageManager>** - Specify the package manager to use for your project.
   * **npm(default)** - Use NPM. https://github.com/npm/cli
   * **yarn** - Use Yarn. https://yarnpkg.com/en/
-* **-Y --yes** - Skip the NPM package creation questions. (Not recommended, as we use some answers provided in it to generate files)
+* **-Y --yes** - Skip the package.json creation questions. (Not recommended, as we use some answers provided in it to generate files)
 * **--noExample** - Opt out of creating an example project.
 * **--noStorybook** - Opt out of creating a storybook project.
 
