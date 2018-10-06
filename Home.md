@@ -211,6 +211,6 @@ Builds your example into a static build output you can deploy somewhere.
 
 Starts your storybook in development mode(default port: 9001). Make sure to run the watch command of your library first.
 
-### example/build
+### storybook/build
 
 Builds your storybook into a static build output you can deploy somewhere.
