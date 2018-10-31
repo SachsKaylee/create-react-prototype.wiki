@@ -159,7 +159,7 @@ Arguments:
   * **none** - create-react-prototype will not be added as a devDependency. (Not recommended, this would require all contributors to have create-react-prototype installed globally)
 * **-P --packageManager <packageManager>** - Specify the package manager to use for your project.
   * **npm** (default) - Use NPM. https://github.com/npm/cli
-  * **yarn** - Use Yarn. https://yarnpkg.com/en/
+  * **yarn** - Use Yarn. https://yarnpkg.com/en/ (Hint: Yarn is currently unsupported - See details: https://github.com/PatrickSachs/create-react-prototype/issues/5)
 * **-Y --yes** - Skip the package.json creation questions. (Not recommended, as we use some answers provided in it to generate files)
 * **--noExample** - Opt out of creating an example project.
 * **--noStorybook** - Opt out of creating a storybook project.
