@@ -199,7 +199,7 @@ Arguments:
 
 * **-W --watch** - Watches the tests for changes. (Only available if *a* git repository exists)
 * **-WA -watchAll** - Watches the tests for changes. (Only available if *no* git repository exists)
-* **-D --debug** - Activates debug output for this command.
+* **--debug** - Activates debug output for this command.
 
 ### publish
 
