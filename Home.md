@@ -152,12 +152,13 @@ See the [Getting Started section](#getting-started) for more details.
 Arguments:
 
 * **-D --dependency \<dependency\>** - Decides on how to add create-react-prototype as a dependency.
-  * **npm(default)** - Adds the create-react-prototype NPM package as a devDependency.
+  * **npm** (default) - Adds the create-react-prototype NPM package as a devDependency. (You can also use `npm@^1.2.0` to e.g. install version ^1.2.0.)
   * **retain** - Your current package.json setting will be retained.
   * **local** - Adds create-react-prototype by determining its local installation path. (Not recommended, only useful if you want to develop on create-react-prototype)
+  * **tgz** - Packs the create-react-prototype into a tarballs and installs the tarball. May require sudo. (Not recommended, only useful if you want to develop on create-react-prototype and test a npm release)
   * **none** - create-react-prototype will not be added as a devDependency. (Not recommended, this would require all contributors to have create-react-prototype installed globally)
 * **-P --packageManager <packageManager>** - Specify the package manager to use for your project.
-  * **npm(default)** - Use NPM. https://github.com/npm/cli
+  * **npm** (default) - Use NPM. https://github.com/npm/cli
   * **yarn** - Use Yarn. https://yarnpkg.com/en/
 * **-Y --yes** - Skip the package.json creation questions. (Not recommended, as we use some answers provided in it to generate files)
 * **--noExample** - Opt out of creating an example project.
