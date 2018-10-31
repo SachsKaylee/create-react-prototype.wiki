@@ -155,7 +155,7 @@ Arguments:
   * **npm** (default) - Adds the create-react-prototype NPM package as a devDependency. (You can also use `npm@^1.2.0` to e.g. install version ^1.2.0.)
   * **retain** - Your current package.json setting will be retained.
   * **local** - Adds create-react-prototype by determining its local installation path. (Not recommended, only useful if you want to develop on create-react-prototype)
-  * **tgz** - Packs the create-react-prototype into a tarballs and installs the tarball. May require sudo. (Not recommended, only useful if you want to develop on create-react-prototype and test a npm release)
+  * **tgz** - Packs the create-react-prototype into a tarball and installs the tarball. May require sudo. (Not recommended, only useful if you want to develop on create-react-prototype and test a npm release)
   * **none** - create-react-prototype will not be added as a devDependency. (Not recommended, this would require all contributors to have create-react-prototype installed globally)
 * **-P --packageManager <packageManager>** - Specify the package manager to use for your project.
   * **npm** (default) - Use NPM. https://github.com/npm/cli
@@ -163,6 +163,7 @@ Arguments:
 * **-Y --yes** - Skip the package.json creation questions. (Not recommended, as we use some answers provided in it to generate files)
 * **--noExample** - Opt out of creating an example project.
 * **--noStorybook** - Opt out of creating a storybook project.
+* **--debug** - Activates debug output for this command.
 
 ### build
 
@@ -172,6 +173,10 @@ ESLint is run over each file to catch as many problems as possible early on. The
 
 The build output is placed under /dist, and mirrors your file structure 1:1. Some additional files like your package.json, README and TypeScript definitions are also copied.
 
+Arguments:
+
+* **--debug** - Activates debug output for this command.
+
 ### watch
 
 Similar to build, but compiles in development mode. Furthermore, the CLI stays active and listens to file system changes. Should anything change, the file or directory will be recompiled & relinted.
@@ -179,6 +184,10 @@ Similar to build, but compiles in development mode. Furthermore, the CLI stays a
 If you get a ENOSPC error, but you actually have free disk space - it means that your OS watcher limit is too low for the amount of files in your library.
 
 Follow this description to increase the limit: https://confluence.jetbrains.com/display/IDEADEV/Inotify+Watches+Limit
+
+Arguments:
+
+* **--debug** - Activates debug output for this command.
 
 ### test
 
@@ -190,15 +199,23 @@ Arguments:
 
 * **-W --watch** - Watches the tests for changes. (Only available if *a* git repository exists)
 * **-WA -watchAll** - Watches the tests for changes. (Only available if *no* git repository exists)
-* **-D --debug**  Runs jest in debug mode
+* **-D --debug** - Activates debug output for this command.
 
 ### publish
 
 Releases your package on NPM. Builds beforehand.
 
+Arguments:
+
+* **--debug** - Activates debug output for this command.
+
 ### pack
 
 Creates a .tgz file in your library root with the identical contents of what would get published to npm. You can install this file in other projects using `npm i /path/to/my-library.tgz` to test it. Builds beforehand.
+
+Arguments:
+
+* **--debug** - Activates debug output for this command.
 
 ### example/start
 
